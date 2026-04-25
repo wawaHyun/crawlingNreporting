@@ -3,3 +3,4 @@ posts.json
 report.txt
 __pycache__/
 *.pyc
+.gitignore
